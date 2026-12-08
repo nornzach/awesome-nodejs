@@ -161,6 +161,7 @@
 - [pageres](https://github.com/sindresorhus/pageres) - Capture website screenshots.
 - [cpy](https://github.com/sindresorhus/cpy) - Copy files.
 - [vtop](https://github.com/MrRio/vtop) - More better top, with nice charts.
+- [crypto-peek](https://github.com/nornzach/crypto-peek) - Peek crypto prices, momentum, and RSI signals from CoinGecko with zero dependencies.
 - [empty-trash](https://github.com/sindresorhus/empty-trash) - Empty the trash.
 - [is-up](https://github.com/sindresorhus/is-up) - Check whether a website is up or down.
 - [is-online](https://github.com/sindresorhus/is-online) - Check if the internet connection is up.
